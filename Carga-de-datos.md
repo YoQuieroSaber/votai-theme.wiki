@@ -1,3 +1,6 @@
+En instancias nuevas de Yo Quiero Saber o si quiere agregar una nueva elección a un sitio existente, siga este proceso. 
+En el caso de que su sitio cubra elecciones primarias y generales, refíerase al artículo [[Elecciones primarias y generales]]
+
 # Proceso de carga de datos
 1. Cree las áreas en /admin/popolo/area/
 
